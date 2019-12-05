@@ -16,7 +16,7 @@ module.exports = {
         rules: [
             {
                 test: /\.njk$/,
-                loader: [
+                use: [
                     {
                         loader: 'exports-loader',
                         options: {
