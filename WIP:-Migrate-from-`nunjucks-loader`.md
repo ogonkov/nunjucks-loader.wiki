@@ -1,5 +1,4 @@
 Unsupported features:
-* Custom filters (TODO)
 * Relative paths to templates (could be released in feature versions, after v1.0.0)
 
 ## Module export
