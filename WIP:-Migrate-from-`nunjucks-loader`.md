@@ -1,1 +1,0 @@
-Moved to [GH Pages](https://ogonkov.github.io/nunjucks-loader/migrate/nunjucks-loader.html)
